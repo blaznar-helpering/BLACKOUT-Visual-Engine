@@ -50,6 +50,12 @@ local function runScene()
   task.wait(2)
   if myToken~=sceneToken then return end
   Audio.Play(activeFolder,Config.Audio.Effects.Roar,"MonsterRoar",1,false)
+  task.wait(2)
+  if myToken~=sceneToken then return end
+  Audio.Play(activeFolder,Config.Audio.Effects.Footstep,"MonsterFootstep",.9,false)
+  task.wait(2)
+  if myToken~=sceneToken then return end
+  Audio.Play(activeFolder,Config.Audio.Effects.Impact,"MonsterImpact",1,false)
   for _,line in ipairs(Config.Audio.VoiceLines) do
    if myToken~=sceneToken then return end
    controller:ShowDialogue(line.Character,line.Text,4)
