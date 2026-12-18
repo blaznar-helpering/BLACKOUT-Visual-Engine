@@ -23,7 +23,7 @@ This repository uses Rojo project mapping.
 3. In Roblox Studio, connect the Rojo plugin to the local server.
 4. Sync into a new test place you own.
 5. Confirm ReplicatedStorage/BlackoutShared and StarterPlayer/StarterPlayerScripts/BlackoutClient exist.
-6. Press Play, then press **B** to start. Press **Escape** to stop.
+6. Press Play, then use the on-screen **WATCH BLACKOUT** button or press **B** to start. Use **STOP** or **Escape** to stop.
 
 You can also create the folders and ModuleScripts manually by copying each file into its matching Roblox Studio location.
 
